@@ -1,4 +1,6 @@
 // PascalCase
+import { Heading } from './components/Heading';
+
 import './styles/theme.css';
 import './styles/global.css';
 
@@ -7,7 +9,7 @@ export function App() {
 
   return (
     <>
-      <h1>Hello, React!</h1>
+      <Heading/>
       <p>
         Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt porro
         labore pariatur aut fuga amet, magni voluptates? Iure, ipsum, dolor qui
